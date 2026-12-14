@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c2d"></canvas>
+  <canvas id="cgl" hidden></canvas>
+  <aside id="panel"></aside>
+  <button id="tab" title="H">Controls</button>
+
+  <script src="lib.js"></script>
+  <script src="panel.js"></script>
+  <!-- Each sketch file registers itself with sketch(...). Add your own here, before main.js. -->
+  <!-- Art -->
+  <script src="sketches/flow.js"></script>
+  <script src="sketches/shader.js"></script>
+  <script src="sketches/starter.js"></script>
+  <!-- Math -->
+  <script src="sketches/julia.js"></script>
+  <script src="sketches/timestable.js"></script>
+  <script src="sketches/attractor.js"></script>
+  <script src="sketches/fourier.js"></script>
+  <!-- Physics -->
+  <script src="sketches/harmonograph.js"></script>
+  <script src="sketches/pendulum.js"></script>
+  <script src="sketches/waves.js"></script>
+  <script src="sketches/chladni.js"></script>
+  <!-- Chemistry -->
+  <script src="sketches/reaction.js"></script>
+  <script src="sketches/orbitals.js"></script>
+  <script src="sketches/matter.js"></script>
+  <!-- Nature -->
+  <script src="sketches/tree.js"></script>
+  <script src="sketches/boids.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
